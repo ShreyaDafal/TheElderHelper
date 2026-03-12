@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>TheElderHelper</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body onload="welcomeMessage()">
+
+<header>
+
+<h2>TheElderHelper</h2>
+
+<nav>
+<img class="logo" src="https://elderaid.in/resources/images/common/banner-bg.png " alt="elderhelper" >
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="products.html">Products</a>
+<a href="service.html">Services</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+<div class="cart" onclick="toggleCart()">
+🛒 Cart <span id="cartCount" class="cart-count">0</span>
+</div>
+
+</header>
+
+<section class="hero">
+
+<h1>Helping the elderly one click at a time</h1>
+
+<p>We provide technical help in all domains for the elderly.</p>
+
+<button>Explore our services</a>
+
+</section>
+
+<section class="page">
+
+<h1>Why Choose Us</h1>
+
+<div class="card-container">
+
+<div class="card">
+
+<img src="https://plus.unsplash.com/premium_photo-1726873375167-656914b96725?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZWxkZXJzJTIwaGVscHxlbnwwfHwwfHx8MA%3D%3D">
+
+<h3>Cordial Customer Care</h3>
+
+<p>Our wonderful team will patiently and slowly guide you one step at a time.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1758686254056-6cd980b9aaee?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZWxkZXJzJTIwc29jaWFsJTIwbWVkaWF8ZW58MHx8MHx8fDA%3D ">
+
+<h3>Screen Recorded Tutorials </h3>
+
+<p>Screen recorded videos with a large red cursor to help you know which exact buttons and functions to use.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://media.istockphoto.com/id/1358492900/photo/thoughtful-man-using-his-phone-while-riding-on-a-train.webp?a=1&b=1&s=612x612&w=0&k=20&c=Lb_7TniI334AlENm6LViDIyIAlv874GVRF4-kiTkvh4= ">
+
+<h3>Help Across All Domains</h3>
+
+<p>Assistance is provided for social media, E-commerce, basic laptop requirements, online meetings, and much much more.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="cart-panel" id="cartPanel">
+
+<div class="cart-header">
+
+<h3>Your Cart</h3>
+
+<button class="close-cart" onclick="toggleCart()">✖</button>
+
+</div>
+
+<ul id="cartItems"></ul>
+
+<div class="cart-footer">
+
+<button onclick="clearCart()" class="clear-cart">Clear Cart</button>
+
+</div>
+
+</div>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-col">
+
+<h3 class="logo">TheElderHelper</h3>
+
+<p>
+Supporting our loved ones through everyday technology with patience and care.
+</p>
+
+<div class="social-icons">
+
+<a href="https://www.instagram.com/levelupofficial.in/"><i class="fab fa-linkedin"></i></a>
+<a href="https://www.linkedin.com/company/levelupevents"><i class="fab fa-instagram"></i></a>
+<a href="https://discord.com/invite/5WjkenMeHC"><i class="fab fa-discord"></i></a>
+<a href="https://youtube.com/@levelupofficial-in?si=9eGdfHSz66hm5krV"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Quick Links</h4>
+
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="service.html">Services</a>
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Primary Domains</h4>
+
+<a href="#">E-commerce Issues</a>
+<a href="#">Social Media Issues</a>
+<a href="#">Basic Laptop Requirements</a>
+<a href="#">Miscellanous</a>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Contact</h4>
+
+<p>Email: hello@TheElderHelper.com</p>
+<p>Location: Mumbai, India</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>© 2026 TheElderHelper | Helping the elderly one click at a time. </p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

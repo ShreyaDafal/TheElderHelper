@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Services</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h2>TheElderHelper</h2>
+
+<nav>
+<img class="logo" src="https://elderaid.in/resources/images/common/banner-bg.png " alt="elderhelper" >
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="products.html">Products</a>
+<a href="service.html">Services</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+<div class="cart" onclick="toggleCart()">
+🛒 Cart <span id="cartCount" class="cart-count">0</span>
+</div>
+
+</header>
+
+<section class="page">
+
+<h1>Our Services</h1>
+<p>Helping the elderly one click at a time.</p>
+
+<div class="card-container">
+
+<!-- Web Development -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZWNvbW1lcmNlfGVufDB8fDB8fHww">
+
+<h3>E-commerce Technical Issues</h3>
+<br>
+
+
+<p>Our goal is to make online shopping simple and stress-free.</p>
+
+<button onclick="toggleDetails('web')">Know More</button>
+
+<div id="web" class="details">
+
+<h4>Overview</h4>
+<p>
+We assist in fixing login issues, payment errors, and order cancellations.
+Support is also provided for returning products or requesting refunds.
+</p>
+
+<h4>Steps</h4>
+
+<ul>
+<li>Understand the problem </li>
+<li>Check the account </li>
+<li>Troubleshoot the issue</li>
+<li>Confirm the solution</li>
+</ul>
+
+</div>
+
+</div>
+
+
+<!-- Startup Building -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1683721003111-070bcc053d8b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c29jaWFsJTIwbWVkaWF8ZW58MHx8MHx8fDA%3D">
+
+<h3>Social Media Technical Issues</h3>
+<br>
+<br>
+
+<p>We make social media safer and easier to use.</p>
+
+<button onclick="toggleDetails('startup')">Know More</button>
+
+<div id="startup" class="details">
+
+<h4>Overview</h4>
+<p>
+Assistance with common problems on social media platforms such as account login, profile settings, or privacy controls.
+We help with posting photos, sending messages, and managing friend requests.
+Support is available for recovering hacked or locked accounts.
+</p>
+
+<h4>Social Media Issue Tackling</h4>
+
+<ul>
+<li>Identify the issue</li>
+<li>Access the account</li>
+<li>Fix the problem</li>
+<li>Provide guidance</li>
+<li>Improve based on feedback</li>
+</ul>
+</div>
+
+</div>
+
+
+<!-- Mentoring -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1620856902651-ce18d6d31d42?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8b2xkJTIwcGVvcGxlJTIwcGhvbmUlMjBwcm9ibGVtc3xlbnwwfHwwfHx8MA%3D%3D">
+
+<h3>Miscellaneous Technical Help</h3>
+<br>
+
+<p>The focus is on helping older people feel confident using technology.</p>
+
+<button onclick="toggleDetails('mentor')">Know More</button>
+
+<div id="mentor" class="details">
+
+<h4>Overview</h4>
+<p>
+General help with other small technical problems not covered in the above categories.
+This may include setting up apps, troubleshooting devices, or basic digital guidance.
+We provide patient and step-by-step support.</p>
+
+<h4>Miscellanous issues will be tackled</h4>
+
+<ul>
+<li>Listen to the request</li>
+<li>Analyze the device or app – Check the settings or system causing the issue.</li>
+<li>Apply the solution – Fix the problem step by step in a simple way.</li>
+<li>Guide the user</li>
+<li>Explain what was done and give tips for future use.</li>
+</ul>
+
+</div>
+
+</div>
+
+
+<!-- Community -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1758686254525-2c5e9698e478?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8b2xkJTIwcGVvcGxlJTIwbGFwdG9wfGVufDB8fDB8fHww">
+
+<h3>Basic Laptop Requirements</h3>
+<br>
+<br>
+<p>Our aim is to make laptops easy and comfortable to use.</p>
+
+<button onclick="toggleDetails('community')">Know More</button>
+
+<div id="community" class="details">
+
+<h4>Overview</h4>
+<p>
+Help with setting up and using laptops for everyday tasks like browsing the internet or sending emails.
+We assist with installing basic software, connecting Wi-Fi, and adjusting settings.
+Support includes fixing slow performance or simple technical problems.</p>
+
+<h4>Steps for Laptop or PC help</h4>
+
+<ul>
+<li>Check the laptop condition</li>
+<li>Set up essentials</li>
+<li>Teach basic usage</li>
+<li>Ensure smooth operation</li>
+<li>Test the laptop and answer any questions the user has.</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="cart-panel" id="cartPanel">
+
+<div class="cart-header">
+
+<h3>Your Cart</h3>
+
+<button class="close-cart" onclick="toggleCart()">✖</button>
+
+</div>
+
+<ul id="cartItems"></ul>
+
+<div class="cart-footer">
+
+<button onclick="clearCart()" class="clear-cart">Clear Cart</button>
+
+</div>
+
+</div>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-col">
+
+<h3 class="logo">TheElderHelper</h3>
+
+<p>
+Supporting our loved ones through everyday technology with patience and care.
+</p>
+
+<div class="social-icons">
+
+<a href="https://www.instagram.com/levelupofficial.in/"><i class="fab fa-linkedin"></i></a>
+<a href="https://www.linkedin.com/company/levelupevents"><i class="fab fa-instagram"></i></a>
+<a href="https://discord.com/invite/5WjkenMeHC"><i class="fab fa-discord"></i></a>
+<a href="https://youtube.com/@levelupofficial-in?si=9eGdfHSz66hm5krV"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Quick Links</h4>
+
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="service.html">Services</a>
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Primary Domains</h4>
+
+<a href="#">E-commerce Issues</a>
+<a href="#">Social Media Issues</a>
+<a href="#">Basic Laptop Requirements</a>
+<a href="#">Miscellanous</a>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Contact</h4>
+
+<p>Email: hello@TheElderHelper.com</p>
+<p>Location: Mumbai, India</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>© 2026 TheElderHelper | Helping the elderly one click at a time. </p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
